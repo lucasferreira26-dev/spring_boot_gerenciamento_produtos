@@ -1,8 +1,8 @@
-# \# Gerenciamento de Produtos - Spring Boot
+## Gerenciamento de Produtos - Spring Boot
 
 
 
-\## 📖 Sobre o Projeto
+## 📖 Sobre o Projeto
 
 
 
@@ -14,39 +14,39 @@ Durante o desenvolvimento foram aplicados conceitos fundamentais do ecossistema 
 
 
 
-\---
+---
 
 
 
-\## 🚀 Tecnologias Utilizadas
+## 🚀 Tecnologias Utilizadas
 
 
 
-\* Java 17
+* Java 17
 
-\* Spring Boot
+* Spring Boot
 
-\* Spring Web
+* Spring Web
 
-\* Spring Data JPA
+* Spring Data JPA
 
-\* Hibernate
+* Hibernate
 
-\* MySQL
+* MySQL
 
-\* Maven
+* Maven
 
-\* Postman
+* Postman
 
-\* IntelliJ IDEA
-
-
-
-\---
+* IntelliJ IDEA
 
 
 
-\## 📂 Arquitetura do Projeto
+---
+
+
+
+## 📂 Arquitetura do Projeto
 
 
 
@@ -58,15 +58,15 @@ O projeto foi desenvolvido utilizando o padrão de Arquitetura em Camadas.
 
 Controller
 
-&#x20;   ↓
+   ↓
 
 Service
 
-&#x20;   ↓
+   ↓
 
 Repository
 
-&#x20;   ↓
+   ↓
 
 Banco de Dados
 
@@ -74,7 +74,7 @@ Banco de Dados
 
 
 
-\### Controller
+### Controller
 
 
 
@@ -82,7 +82,7 @@ Recebe as requisições HTTP e retorna as respostas da API.
 
 
 
-\### Service
+### Service
 
 
 
@@ -90,7 +90,7 @@ Implementa as regras de negócio da aplicação.
 
 
 
-\### Repository
+### Repository
 
 
 
@@ -98,7 +98,7 @@ Realiza a comunicação com o banco de dados utilizando Spring Data JPA.
 
 
 
-\### Entity
+### Entity
 
 
 
@@ -106,11 +106,11 @@ Representa a tabela `produto` do banco de dados através da classe `Produto`.
 
 
 
-\---
+---
 
 
 
-\## 🗂️ Estrutura do Projeto
+## 🗂️ Estrutura do Projeto
 
 
 
@@ -120,43 +120,43 @@ src
 
 └── main
 
-&#x20;   ├── java
+   ├── java
 
-&#x20;   │   └── com.lucas.gerenciamento\_produtos
+   │   └── com.lucas.gerenciamento_produtos
 
-&#x20;   │       ├── controller
+   │       ├── controller
 
-&#x20;   │       │   └── ProdutoController
+   │       │   └── ProdutoController
 
-&#x20;   │       ├── service
+   │       ├── service
 
-&#x20;   │       │   └── ProdutoService
+   │       │   └── ProdutoService
 
-&#x20;   │       ├── repository
+   │       ├── repository
 
-&#x20;   │       │   └── ProdutoRepository
+   │       │   └── ProdutoRepository
 
-&#x20;   │       ├── model
+   │       ├── model
 
-&#x20;   │       │   └── Produto
+   │       │   └── Produto
 
-&#x20;   │       └── GerenciamentoProdutosApplication
+   │       └── GerenciamentoProdutosApplication
 
-&#x20;   │
+   │
 
-&#x20;   └── resources
+   └── resources
 
-&#x20;       └── application.properties
+       └── application.properties
 
 ```
 
 
 
-\---
+---
 
 
 
-\## 🗃️ Banco de Dados
+## 🗃️ Banco de Dados
 
 
 
@@ -168,11 +168,11 @@ Tabela utilizada:
 
 CREATE TABLE produto (
 
-&#x20;   id BIGINT AUTO\_INCREMENT PRIMARY KEY,
+   id BIGINT AUTO_INCREMENT PRIMARY KEY,
 
-&#x20;   nome VARCHAR(100) NOT NULL,
+   nome VARCHAR(100) NOT NULL,
 
-&#x20;   preco DECIMAL(10,2) NOT NULL
+   preco DECIMAL(10,2) NOT NULL
 
 );
 
@@ -180,15 +180,15 @@ CREATE TABLE produto (
 
 
 
-\---
+---
 
 
 
-\## 🔗 Endpoints da API
+## 🔗 Endpoints da API
 
 
 
-\### Buscar todos os produtos
+### Buscar todos os produtos
 
 
 
@@ -200,23 +200,23 @@ GET /produtos
 
 
 
-\#### Exemplo de resposta
+#### Exemplo de resposta
 
 
 
 ```json
 
-\[
+[
 
-&#x20; {
+ {
 
-&#x20;   "id": 1,
+   "id": 1,
 
-&#x20;   "nome": "Notebook",
+   "nome": "Notebook",
 
-&#x20;   "preco": 4500.00
+   "preco": 4500.00
 
-&#x20; }
+ }
 
 ]
 
@@ -224,11 +224,11 @@ GET /produtos
 
 
 
-\---
+---
 
 
 
-\### Buscar produto por ID
+### Buscar produto por ID
 
 
 
@@ -240,7 +240,7 @@ GET /produtos/{id}
 
 
 
-\#### Exemplo
+#### Exemplo
 
 
 
@@ -252,11 +252,11 @@ GET /produtos/1
 
 
 
-\---
+---
 
 
 
-\### Cadastrar produto
+### Cadastrar produto
 
 
 
@@ -268,7 +268,7 @@ POST /produtos
 
 
 
-\#### Body
+#### Body
 
 
 
@@ -276,9 +276,9 @@ POST /produtos
 
 {
 
-&#x20;   "nome": "Mouse Gamer",
+   "nome": "Mouse Gamer",
 
-&#x20;   "preco": 199.90
+   "preco": 199.90
 
 }
 
@@ -286,11 +286,11 @@ POST /produtos
 
 
 
-\---
+---
 
 
 
-\### Atualizar produto
+### Atualizar produto
 
 
 
@@ -302,7 +302,7 @@ PUT /produtos/{id}
 
 
 
-\#### Body
+#### Body
 
 
 
@@ -310,9 +310,9 @@ PUT /produtos/{id}
 
 {
 
-&#x20;   "nome": "Mouse Gamer RGB",
+   "nome": "Mouse Gamer RGB",
 
-&#x20;   "preco": 249.90
+   "preco": 249.90
 
 }
 
@@ -320,11 +320,11 @@ PUT /produtos/{id}
 
 
 
-\---
+---
 
 
 
-\### Remover produto
+### Remover produto
 
 
 
@@ -336,7 +336,7 @@ DELETE /produtos/{id}
 
 
 
-\#### Exemplo
+#### Exemplo
 
 
 
@@ -348,11 +348,11 @@ DELETE /produtos/1
 
 
 
-\---
+---
 
 
 
-\## ⚙️ Configuração do Banco de Dados
+## ⚙️ Configuração do Banco de Dados
 
 
 
@@ -362,11 +362,11 @@ Arquivo `application.properties`:
 
 ```properties
 
-spring.datasource.url=jdbc:mysql://localhost:3306/gerenciamento\_produtos
+spring.datasource.url=jdbc:mysql://localhost:3306/gerenciamento_produtos
 
-spring.datasource.username=SEU\_USUARIO
+spring.datasource.username=SEU_USUARIO
 
-spring.datasource.password=SUA\_SENHA
+spring.datasource.password=SUA_SENHA
 
 
 
@@ -378,27 +378,27 @@ spring.jpa.show-sql=true
 
 
 
-\---
+---
 
 
 
-\## ▶️ Como Executar o Projeto
+## ▶️ Como Executar o Projeto
 
 
 
-\### Clonar o repositório
+### Clonar o repositório
 
 
 
 ```bash
 
-git clone URL\_DO\_REPOSITORIO
+git clone https://github.com/lucasferreira26-dev/spring_boot_gerenciamento_produtos.git
 
 ```
 
 
 
-\### Entrar na pasta do projeto
+### Entrar na pasta do projeto
 
 
 
@@ -410,7 +410,7 @@ cd gerenciamento-produtos
 
 
 
-\### Executar com Maven
+### Executar com Maven
 
 
 
@@ -434,11 +434,11 @@ GerenciamentoProdutosApplication
 
 
 
-\---
+---
 
 
 
-\## 🎯 Objetivos de Aprendizagem
+## 🎯 Objetivos de Aprendizagem
 
 
 
@@ -446,71 +446,71 @@ Neste projeto foram praticados os seguintes conceitos:
 
 
 
-\* Desenvolvimento de APIs REST com Spring Boot
+* Desenvolvimento de APIs REST com Spring Boot
 
-\* Arquitetura em Camadas
+* Arquitetura em Camadas
 
-\* Injeção de Dependência
+* Injeção de Dependência
 
-\* Spring Web
+* Spring Web
 
-\* Spring Data JPA
+* Spring Data JPA
 
-\* Hibernate
+* Hibernate
 
-\* Persistência de Dados
+* Persistência de Dados
 
-\* Integração com MySQL
+* Integração com MySQL
 
-\* Operações CRUD
+* Operações CRUD
 
-\* Testes de endpoints utilizando Postman
+* Testes de endpoints utilizando Postman
 
-\* Organização de projetos Maven
-
-
-
-\---
+* Organização de projetos Maven
 
 
 
-\## 📚 Conceitos Aplicados
+---
 
 
 
-\* API REST
-
-\* CRUD
-
-\* HTTP (GET, POST, PUT e DELETE)
-
-\* Controllers
-
-\* Services
-
-\* Repositories
-
-\* Entidades JPA
-
-\* Persistência de dados
-
-\* Banco de dados relacional
-
-\* Maven
-
-\* Spring Boot
+## 📚 Conceitos Aplicados
 
 
 
-\---
+* API REST
+
+* CRUD
+
+* HTTP (GET, POST, PUT e DELETE)
+
+* Controllers
+
+* Services
+
+* Repositories
+
+* Entidades JPA
+
+* Persistência de dados
+
+* Banco de dados relacional
+
+* Maven
+
+* Spring Boot
 
 
 
-\## 👨‍💻 Autor
+---
 
 
 
-\*\*Lucas Ferreira\*\*
+## 👨‍💻 Autor
+
+
+
+**Lucas Ferreira**
 
 
 
